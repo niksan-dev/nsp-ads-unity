@@ -1,0 +1,9 @@
+{
+    "name": "com.nsp.ads.unity",
+    "displayName": "NSP-Ads-Unity",
+    "version": "1.0.0",
+    "dependencies": {
+        "com.nsp.ads.core": "1.0.0",
+        "com.unity.ads": "4.12.2"
+    }
+}

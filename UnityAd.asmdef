@@ -1,0 +1,6 @@
+{
+    "name": "UnityAd",
+    "references": [
+        "AdsCore"
+    ]
+}
